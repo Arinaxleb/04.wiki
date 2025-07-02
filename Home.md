@@ -1,4 +1,5 @@
 tar cvpzf backup.tgz –exclude=/proc –exclude=/lost+found –exclude=/backup.tgz –exclude=/mnt –exclude=/sys –exclude=/web /
+чечики
 sudo apt install gnome-system-tools
 1. Средство для мониторинга и визуализации системы
 Zabbix
