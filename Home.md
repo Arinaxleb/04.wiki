@@ -1,0 +1,28 @@
+1. Средство для мониторинга и визуализации системы
+Zabbix
+sudo apt update
+sudo apt install zabbix-server-mysql zabbix-frontend-php zabbix-agent
+НЕ ОПНЯТНО К КАКОЙ ВЕРСИИ ПОДОЙДЕТ 
+2. Графический редактор
+его можно черещ маркет обычный паинт
+GIMP
+sudo apt install gimp inkscape
+3. Пакет офисных программ
+также можно черещ маркет это обычный офис
+LibreOffice
+sudo apt install libreoffice
+4. Архиваторы
+также можно через маркет обычный архиватор либой на зипку
+sudo apt install p7zip-full
+5. Утилиты для аппаратных характеристик
+sudo apt install hardinfo
+6. Антивирусное программное обеспечение
+sudo apt install clamav
+sudo freshclam  # обновление базы необязательно
+7. Среда разработки
+также через маркет вижуалстудио
+Eclipse IDE
+sudo apt install eclipse
+8. Системы управления базами данных (СУБД)
+MySQL
+sudo apt install mysql-server
