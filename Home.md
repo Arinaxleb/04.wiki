@@ -29,3 +29,6 @@ sudo apt install eclipse
 8. Системы управления базами данных (СУБД)
 MySQL
 sudo apt install mysql-server
+
+
+https://docs.google.com/document/d/11aIIFjcyCDH2AQDXNhg2iHWt372H6PT_0NzwTs3qcoE/edit?clckid=e1733fe6&tab=t.0
